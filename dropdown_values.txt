@@ -1,0 +1,51 @@
+ELECTION COMMISSION DROPDOWN VALUES
+==================================================
+
+ELECTION (30 options):
+----------------------------------------
+ 1. Assembly GEN-BYE-Election-OCT-NOV-2025
+ 2. Assembly BYE-Election-May-June-2025
+ 3. GEN-BYE-Election-JAN-FEB-2025
+ 4. Assembly GEN-BYE-Election-OCT-NOV-2024
+ 5. General-Election-Aug-Oct-2024
+ 6. Assembly BYE-Election-Jun-July-2024
+ 7. General Election 2024
+ 8. Rajasthan-Adjourned-2023
+ 9. Election-Oct-Dec-2023
+10. BYE-Election-Aug-Sep-2023
+11. Election-Apr-May-2023
+12. Election-Jan-March-2023
+13. Election-Oct-Dec-2022
+14. BYE-Election-Oct-Nov-2022
+15. Election-June-2022
+16. Election-May-June-2022
+17. Election-March-Apr-2022
+18. Election-Jan-March-2022
+19. Election-Oct-Nov-2021
+20. Election-Sep-Oct-2021
+21. Election-Feb-May-2021
+22. Election-September-2020
+23. GEN-Election-Feb-2020-Delhi
+24. BYE-Election-DEC-2019-Karnataka
+25. Election-Dec-2019_GEN
+26. Election-Nov-2019_BYE
+27. Election-October-2019
+28. Election-September-2019
+29. Election-August-2019
+30. Election-May-2019
+
+ELECTION TYPE (2 options):
+----------------------------------------
+ 1. AC - GENERAL
+ 2. AC - BYE
+
+STATE (1 options):
+----------------------------------------
+ 1. Bihar
+
+PHASE (0 options):
+----------------------------------------
+
+CONSTITUENCY (0 options):
+----------------------------------------
+
